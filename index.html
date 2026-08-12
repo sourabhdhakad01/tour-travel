@@ -102,13 +102,14 @@
         <p>Tell us where you want to go and we'll help you plan your trip.</p>
     </div>
 
-    <form class="booking-form">
+    <form action="https://formspree.io/f/xkjwbnlw" method="POST" class="booking-form">
 
         <div class="form-group">
             <label for="name">Full Name</label>
             <input
                 type="text"
                 id="name"
+                name="name"
                 placeholder="Enter your name"
                 required
             >
@@ -119,6 +120,7 @@
             <input
                 type="email"
                 id="email"
+                name="email"
                 placeholder="Enter your email"
                 required
             >
@@ -126,7 +128,7 @@
 
         <div class="form-group">
             <label for="destination">Destination</label>
-            <select id="destination" required>
+            <select id="destination" name="destination" required>
                 <option value="">Choose destination</option>
                 <option>Switzerland</option>
                 <option>Bali</option>
@@ -141,7 +143,7 @@
 
             <div class="form-group">
                 <label for="date">Travel Date</label>
-                <input type="date" id="date" required>
+                <input type="date" id="date" name="date" required>
             </div>
 
             <div class="form-group">
@@ -149,6 +151,7 @@
                 <input
                     type="number"
                     id="people"
+                    name="people"
                     min="1"
                     placeholder="No. of people"
                     required
@@ -161,6 +164,7 @@
             <label for="message">Message</label>
             <textarea
                 id="message"
+                name="message"
                 placeholder="Tell us about your trip..."
                 rows="4"
             ></textarea>
